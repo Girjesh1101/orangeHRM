@@ -5,7 +5,7 @@ import pytest
 from playwright.sync_api import Page
 
 from conftest import BASE_URL
-from services.job.job_service import JobService
+from services.admin.job.job_service import JobService
 from services.login_services import LoginService
 from test_data.factory.admin.job.job_factory import JobDataFactory
 from test_data.factory.login_factory import LoginFactory
